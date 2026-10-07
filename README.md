@@ -23,7 +23,7 @@
 
 <h2>👨‍💻 About Me</h2>
 
-> *"The best way to predict the future is to invent it."* — Alan Kay
+> *"The best way to predict the future is to invent it."* - Alan Kay
 
 - 🌱 I’m currently learning **Web Development, Data Science & Competitive Programming.**
 - 👨‍💻 All of my projects are available at [My Portfolio](https://raj-portfolio-gamma.vercel.app/)  
