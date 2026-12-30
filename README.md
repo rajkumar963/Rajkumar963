@@ -1,131 +1,144 @@
-<h1 align="center"><b>Hi 👋, I'm RAJKUMAR👨‍💻</b></h1>
-<!-- <h3 align="center">A passionate Software Engineer from India</h3> -->
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&duration=3000&pause=1000&color=00F7EE&center=true&vCenter=true&width=500&lines=Frontend+Developer;Backend+Developer;Competitive+Programmer;Generative+AI+Explorer" alt="Typing SVG" />
-</h1>
-
-<p align="center">
-    <a href="https://x.com/R_Rajkumar_3690"><img src="https://img.shields.io/badge/-Twitter-1da1f2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-    <a href="https://www.linkedin.com/in/rajkumar963/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://www.instagram.com/r_rajkumar_3690/"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-    <a href="mailto:rajkumarsaw597@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-    <a href="https://rajkumar-portfolio-ten.vercel.app/"><img src="https://img.shields.io/badge/-Website-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
-</p>
-
+<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=rajkumar963&style=for-the-badge&color=blueviolet" alt="Profile Views" />
-  <img src="https://img.shields.io/github/stars/rajkumar963?affiliations=OWNER&style=for-the-badge&color=yellow" alt="GitHub Stars" />
-  <img src="https://img.shields.io/github/followers/rajkumar963?style=for-the-badge&color=green" alt="GitHub Followers" />
-</div>
 
-<img align="right" alt="Coding" width="300" height="200" style="margin-top: 100px; padding-top: 50px;" src="https://i.gifer.com/JXA0.gif"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,50:0E7490,100:22D3EE&text=Rajkumar&fontColor=FFFFFF&fontSize=64&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=57&animation=fadeIn" alt="Rajkumar, Full Stack Developer" />
 
-
-<h2>👨‍💻 About Me</h2>
-
-> *"The best way to predict the future is to invent it."* - Alan Kay
-
-- 🌱 I’m currently learning **Web Development, Data Science & Competitive Programming.**
-- 👨‍💻 All of my projects are available at [My Portfolio](https://raj-portfolio-gamma.vercel.app/)  
-- 📫 How to reach me: **connectrajkumar3690@gmail.com**  
-- ⚡ Fun fact: **I am funny😂**
-
----
-
-<h2 align="center">🛠️ Tech Arsenal</h2>
-
-<div align="center">
-  <h3>Languages & Frameworks</h3>
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,react,nextjs" /><br />
-  <h3>Database</h3>
-  <img src="https://skillicons.dev/icons?i=docker,mongodb,postgres,mysql" /><br />
-  <!-- <h3>AI/ML & Backend</h3>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,flask,django,fastapi,spring,dotnet,laravel,ruby" /><br /> -->
-  <h3>Development Tools</h3>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" /><br />
-  <h3>Frontend & Build Tools</h3>
-  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,materialui,vite,babel" />
-</div>
-
-
-
-
----
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rajkumar963&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Rajkumar's GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=rajkumar963&theme=tokyonight&hide_border=true" alt="Rajkumar's Streak" />
-</div>
-
-<div align="center">
-  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajkumar963&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true&layout=compact" alt="Top Languages" />
-  <img width="60%" src="https://github-contributor-stats.vercel.app/api?username=rajkumar963&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" alt="Top Contributed Repos" />
-</div>
-
-
-
-## 🏅 Programming Journey
-
-<div align="center">
-  
-**Platforms & Achievements**
-  
-<a href="https://codeforces.com/profile/Bitcoder3690">
-  <img src="https://img.shields.io/badge/Codeforces-Newbie-blue?style=for-the-badge&logo=codeforces" />
-</a>
-<a href="https://www.codechef.com/users/bitcoder3690">
-  <img src="https://img.shields.io/badge/CodeChef-1⭐-orange?style=for-the-badge&logo=codechef" />
-</a>
-<a href="https://leetcode.com/u/BitCoder3690/">
-  <img src="https://img.shields.io/badge/LeetCode-Active-yellow?style=for-the-badge&logo=leetcode" />
+<a href="https://raj-portfolio-gamma.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=560&height=45&lines=I+build+fast%2C+responsive+web+products;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Tailwind;Competitive+programmer;Generative+AI+explorer" alt="I build fast, responsive web products" />
 </a>
 
+<br />
+
+<a href="https://raj-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=0F172A" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/rajkumar963/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:rajkumarsaw597@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
+<a href="https://x.com/R_Rajkumar_3690"><img src="https://img.shields.io/badge/Twitter-0F172A?style=for-the-badge&logo=x&logoColor=22D3EE" alt="X (Twitter)" /></a>
+<a href="https://www.instagram.com/r_rajkumar_3690/"><img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=22D3EE" alt="Instagram" /></a>
+
 </div>
+
+<br />
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+## 👋 About me
+
+I'm a developer who turns ideas into live products: startup platforms, booking flows, property search and trading dashboards. Most of my work is in **React, Next.js and TypeScript**.
+
+- 🚀 **Shipped:** five live platforms, all linked below
+- 🌱 **Learning:** web development, data science and competitive programming
+- 🤝 **Open to:** collaborations and frontend or full stack projects
+- 😄 **Fun fact:** I'm funny. My code comments can prove it.
+
+<br />
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🎓 <a href="https://www.schoolofstartups.live/">PW School of Startups</a></h3>
+      <p>An entrepreneurship platform for founders across India, with startup programs, mentor showcases, challenges and funding information. I built the responsive frontend.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>REST APIs</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://pwleapx.com/">PW LeapX</a></h3>
+      <p>Helps startups turn ideas into digital products, with service pages, case studies and enquiry flows.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛕 <a href="https://www.aapkiyatra.com/user">Aapki Yatra</a></h3>
+      <p>Pilgrimage planning for solo travellers, families and groups, from destination discovery to booking.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏠 <a href="https://www.staysolutions.in/">Stay Solution</a></h3>
+      <p>Brokerage-free search for PGs, rooms and flats, with filters, shortlists, Near Me and direct owner contact.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Node.js</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 <a href="https://www.etofficial.com/">ET Official</a></h3>
+      <p>Trading education with a built-in trade journal, analytics, courses and a crypto payment flow.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/BitCoder3690?theme=dark&font=source_code_pro&width=500&border=0&radius=10" />
+  <a href="https://raj-portfolio-gamma.vercel.app/"><b>See more on my portfolio →</b></a>
 </div>
 
+<br />
 
-## 📈 Contribution Activity
+<!-- ═══════════════ TECH STACK ═══════════════ -->
+## 🛠️ Tech stack
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,cpp,c" alt="TypeScript, JavaScript, C++, C" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,sass,bootstrap,materialui" alt="React, Next.js, Tailwind CSS, HTML, CSS, Sass, Bootstrap, Material UI" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend &amp; data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,mongodb,postgres,mysql" alt="Node.js, MongoDB, PostgreSQL, MySQL" /></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vite,babel" alt="Git, GitHub, Docker, VS Code, Postman, Vite, Babel" /></td>
+  </tr>
+</table>
+
+<br />
+
+<!-- ═══════════════ GITHUB ACTIVITY ═══════════════ -->
+## 📊 GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajkumar963&theme=github-compact&hide_border=true&area=true" />
+  <img src="https://streak-stats.demolab.com/?user=rajkumar963&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=94A3B8&dates=64748B&stroke=1E293B" alt="Rajkumar's GitHub contribution streak" />
+  <br /><br />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajkumar963&hide_border=true&area=true&bg_color=0D1117&color=94A3B8&title_color=22D3EE&line=22D3EE&point=FFFFFF&area_color=0E7490" alt="Rajkumar's GitHub contribution graph" />
 </div>
 
----
+<br />
 
-<h3>🏆 GitHub Trophies</h3>
-<div style="overflow-x: auto; white-space: nowrap;">
-  <img src="https://github-profile-trophy.vercel.app/?username=rajkumar963&theme=dracula&margin-w=15&margin-h=15" alt="rajkumar963 trophies" />
-</div>
-
----
-## 🤝 Let's Build Something Amazing Together
+<!-- ═══════════════ COMPETITIVE PROGRAMMING ═══════════════ -->
+## 🧩 Competitive programming
 
 <div align="center">
 
-**Open to collaborations, exciting projects, and meaningful conversations**
+<a href="https://leetcode.com/u/BitCoder3690/"><img src="https://img.shields.io/badge/LeetCode-BitCoder3690-22D3EE?style=for-the-badge&logo=leetcode&logoColor=22D3EE&labelColor=0F172A" alt="LeetCode: BitCoder3690" /></a>
+<a href="https://codeforces.com/profile/Bitcoder3690"><img src="https://img.shields.io/badge/Codeforces-Bitcoder3690-22D3EE?style=for-the-badge&logo=codeforces&logoColor=22D3EE&labelColor=0F172A" alt="Codeforces: Bitcoder3690" /></a>
+<a href="https://www.codechef.com/users/bitcoder3690"><img src="https://img.shields.io/badge/CodeChef-bitcoder3690-22D3EE?style=for-the-badge&logo=codechef&logoColor=22D3EE&labelColor=0F172A" alt="CodeChef: bitcoder3690" /></a>
 
-Whether you're passionate about cutting-edge web experiences, need a frontend development partner, or just want to chat about technology — I'm always excited to connect with fellow builders and innovators.
+<br />
 
-<a href="https://x.com/R_Rajkumar_3690">
-  <img src="https://img.shields.io/badge/Follow%20on%20Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/rajkumar963/">
-  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:rajkumarsaw597@gmail.com">
-  <img src="https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<a href="https://leetcode.com/u/BitCoder3690/"><img src="https://leetcard.jacoblin.cool/BitCoder3690?theme=dark&font=source_code_pro&width=500&border=0&radius=10" alt="LeetCode stats for BitCoder3690" /></a>
 
 </div>
 
----
+<br />
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=100&section=footer" />
-  
-  <sub>💡 <em>Always learning, always building, always growing</em></sub>
+
+## 🤝 Let's build something together
+
+Have a project in mind, need a developer, or just want to talk tech?
+
+<a href="mailto:rajkumarsaw597@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-22D3EE?style=for-the-badge&logo=gmail&logoColor=0F172A" alt="Send me an email" /></a>
+
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=rajkumar963&style=flat-square&color=0E7490&label=Profile+views" alt="Profile views" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:22D3EE,50:0E7490,100:0F172A" alt="" />
+
 </div>
